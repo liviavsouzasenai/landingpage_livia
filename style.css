@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f7f3ea;
+  color: #1c3a2f;
+  text-align: center;
+  line-height: 1.4;
+}
+
+header, .banner, footer {
+  background: #0d2a21;
+  color: #f7f3ea;
+  padding: 18px 20px;
+}
+
+header {
+    border-bottom: 1px solid #c9a961; 
+    letter-spacing: 2px; 
+}
+header strong { 
+    display: block; 
+    font-size: 20px; 
+    font-weight: normal; 
+    margin-bottom: 6px; 
+}
+header a { 
+    color: #f7f3ea; 
+    text-decoration: none; 
+    font-size: 11px; 
+    text-transform: uppercase; 
+    margin: 0 10px; 
+}
+header a:hover, h1, strong {
+     color: #dcc07a;
+}
+
+.banner {
+     padding: 35px 20px;    
+     border-bottom: 3px solid #8b1e24;
+}
+
+.etiqueta-natal, .desconto {
+  background: #8b1e24;
+  color: #fff;
+  font-size: 10px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 12px;
+}
+
+.desconto { 
+    position: absolute; 
+    top: 14px; 
+    right: 14px; 
+    border-radius: 3px; 
+}
+
+h1 { 
+    margin: 8px 0; 
+    font-size: 26px; 
+    font-weight: normal; 
+    letter-spacing: 3px; 
+}
+h2 { 
+    font-weight: normal; 
+    font-size: 22px; 
+    margin: 30px 0 16px; 
+}
+h2::after { 
+    content: ""; 
+    display: block; 
+    width: 40px; 
+    height: 1px; 
+    background: #c9a961; 
+    margin: 6px auto 0; 
+}
+h3 { 
+    font-weight: normal; 
+    font-size: 15px;
+    margin: 10px 0 4px; 
+}
+
+main { 
+    max-width: 960px; 
+    margin: auto; 
+    padding: 0 16px 35px; 
+}
+
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.beneficios { 
+    grid-template-columns: repeat(3, 1fr); 
+}
+.contato-colunas { 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 14px; 
+    max-width: 500px; 
+    margin: 15px auto; 
+}
+
+.card, .contato-box {
+  position: relative;
+  background: #fff;
+  border: 1px solid #eadfc4;
+  border-radius: 6px;
+  padding: 10px 10px 16px;
+  box-shadow: 0 6px 18px rgba(13, 42, 33, 0.07);
+}
+
+.card { 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+}
+.card img { 
+    width: 100%; 
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 4px; 
+}
+.card p { 
+    font-size: 12px;
+     margin: 3px 0; 
+}
+
+.preco-antigo { 
+    text-decoration: 
+    line-through; 
+    color: #888; 
+    font-size: 11px; 
+    margin-top: 6px; 
+}
+.preco {
+     color: #8b1e24; 
+     font-weight: bold; 
+     font-size: 15px; 
+     margin-bottom: 10px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid #1c3a2f;
+  color: #1c3a2f;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 10px;
+}
+
+.destaque-btn, .botao:hover { 
+    background: #1c3a2f;
+     color: #dcc07a; 
+}
+.contato-box {
+     margin-top: 30px; 
+}
+.contato-colunas strong { 
+    color: #1c3a2f; 
+    font-size: 14px; 
+}
+
+footer { 
+    font-size: 12px;
+    border-top: 2px solid #c9a961; 
+}
+
+@media (max-width: 700px) {
+  .grade, .beneficios, 
+  .contato-colunas {grid-template-columns: repeat(2, 1fr); }
+}
